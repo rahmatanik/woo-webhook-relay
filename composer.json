@@ -1,0 +1,8 @@
+{
+  "name": "rahmatanik/woo-webhook-relay",
+  "description": "WooCommerce plugin: signed order webhooks with background retries",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": { "php": ">=8.0" },
+  "scripts": { "test": "php tests/run.php" }
+}
